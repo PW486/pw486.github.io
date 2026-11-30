@@ -6,16 +6,16 @@
     "label": "A lightweight desktop client for Instagram DM. Stay focused on conversations without the feed."
   },
   {
-    "name": "Auto Link Clicker",
-    "url": "https://auto-link-clicker.vercel.app/",
-    "image": "https://auto-link-clicker.vercel.app/og-image.png",
-    "label": "Open links from a list, click the button you choose on each page, and close the tabs automatically. Supports up to 100 parallel tabs and CSS selector or text matching, in English and Korean."
-  },
-  {
     "name": "FlyConvert",
     "url": "https://fly-convert.vercel.app/",
     "image": "https://fly-convert.vercel.app/og-image.png",
     "label": "Find the cheapest flights. Generate links for various flight platforms at once to compare side-by-side, and paste any link you found to verify the lowest fare."
+  },
+  {
+    "name": "Auto Link Clicker",
+    "url": "https://auto-link-clicker.vercel.app/",
+    "image": "https://auto-link-clicker.vercel.app/og-image.png",
+    "label": "Open links from a list, click the button you choose on each page, and close the tabs automatically. Supports up to 100 parallel tabs and CSS selector or text matching, in English and Korean."
   },
   {
     "name": "Schengen Calculator",
@@ -42,16 +42,16 @@
     "label": "Find your next base: digital nomad cities compared equally on monthly Airbnb rent and Numbeo Safety Index, with neighborhood guides and essential services."
   },
   {
+    "name": "Kooda",
+    "url": "https://kooda-lang.vercel.app/",
+    "image": "https://kooda-lang.vercel.app/og-image.jpg",
+    "label": "Free Korean lessons for the language people actually speak. Hangul, K-drama phrases, and everyday conversation. 240 lessons, no account needed."
+  },
+  {
     "name": "InfinitePuppy",
     "url": "https://infinite-puppy.vercel.app/",
     "image": "https://infinite-puppy.vercel.app/og-image.png",
     "label": "Explore an infinite world of adorable puppies and discover pure joy in every scroll."
-  },
-  {
-    "name": "Cinder Paper",
-    "url": "https://cinder-paper.vercel.app/",
-    "image": "https://cinder-paper.vercel.app/og-image.png",
-    "label": "A notebook with no memory. Write everything down, then watch it burn to ash. Nothing is saved, nothing follows you."
   },
   {
     "name": "Space Sweeper: Survivors",
@@ -66,16 +66,16 @@
     "label": "A cozy low-poly island life sim — build, fish, and relax as a cute cat."
   },
   {
-    "name": "Kooda",
-    "url": "https://kooda-lang.vercel.app/",
-    "image": "https://kooda-lang.vercel.app/og-image.jpg",
-    "label": "Free Korean lessons for the language people actually speak. Hangul, K-drama phrases, and everyday conversation. 240 lessons, no account needed."
-  },
-  {
     "name": "EditNow",
     "url": "https://editnow.vercel.app/",
     "image": "https://editnow.vercel.app/og-image.png",
     "label": "EditNow is a free browser-based canvas editor with layers, selections/masks, adjustments, vector pen and brushes. No sign-up, autosaves locally, exports PNG/JPG/WebP/SVG and PSD."
+  },
+  {
+    "name": "Cinder Paper",
+    "url": "https://cinder-paper.vercel.app/",
+    "image": "https://cinder-paper.vercel.app/og-image.png",
+    "label": "A notebook with no memory. Write everything down, then watch it burn to ash. Nothing is saved, nothing follows you."
   },
   {
     "name": "The Quiet Observer",
